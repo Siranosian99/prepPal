@@ -17,8 +17,8 @@ class ApiService {
   final Dio _dio3 = Dio(
       BaseOptions(
         baseUrl: ApiConsts.baseUrl,
-        connectTimeout: const Duration(seconds: 10),
-        receiveTimeout: const Duration(seconds: 10),
+        connectTimeout: const Duration(seconds: 50),
+        receiveTimeout: const Duration(seconds: 50),
       ),
     )
     ..interceptors.add(
